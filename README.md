@@ -1,37 +1,24 @@
----
-### Hi there 👋
----
-- I'm Jorge Lucas from Brasil ![Br_16x_16](https://user-images.githubusercontent.com/93394405/144139106-99f1d81c-248f-40ac-be2d-ffa223a19f1f.png).
+# Hi there 👋 I'm Jorge Lucas
 
-- Studying to be a music teacher ♫ UFPA-Universidade Federal do Pará. ![UFPA PNG](https://user-images.githubusercontent.com/93394405/144149775-1f5a65f1-1d7c-46fb-a182-f88c8ac6faeb.png) 
-
-- I have few informal experience with coding, sometimes since I was a child (maybe 10 years old), I already have my Blogger ![Blogger_16x_16](https://user-images.githubusercontent.com/93394405/144141322-effc38af-220a-4dc9-b4a4-c1a2eca0e040.png) Profiles with HTML. today Blogger is WordPress. and my blog no longer exists :(
-
-- as a child I edited mods for Counter-Strike 1.6 ![counter_strike_16x_16](https://user-images.githubusercontent.com/93394405/144141779-e4905115-2b31-4cbe-be43-1e1b95968c07.png) and hosted them on HLDS to play with my friends. 
-
-- at the age of fourteen, I was accepted at the technical school in computer science, But i not finished cos'I didn't feel I was learning something usefull (outdataded contentschollar) 
-
-- I learn some English, And i can use as well, but im not a good speaker language. Native Language > Portuguese.
-
-- Learning Linux Terminal, Git, Github, Excel,  And Html. 
-
-- I’m looking for help with About to be a DEV
-
-- Why im learning? Curiosity, As a Hobbie, because i Like it :D
-
-- Futures Objetives is "work-to-learn" use one job as Dev to learn and find another opportunities to learn.
+Graduated in **Music** and transitioning into tech, with hands-on self-taught experience in operating systems, networking basics, programming fundamentals, and front-end development. Based in **Belém, Brazil**, open to **full-time remote (home office)** work during business hours.
 
 ---
 
-### I'm returning today to coding, wish me good luck. see ya!
-    >Jorge Lucas 30/NOV/21.
- 
+### 🎯 About & Career Transition
+* **Background:** Degree in Music completed, paired with a technical high school track in IT taken through its final term.
+* **Curiosity-driven:** Most of my tech skills come from genuine curiosity and hands-on experimentation—breaking things down, troubleshooting, and learning new tools on my own.
+* **Looking for:** An entry point or opportunity where I can contribute with organization, analytical thinking, and strong written communication while growing in tech, systems, or customer-facing/commercial tech roles.
+* **Languages:** Portuguese (native) · English (intermediate).
 
+---
 
+### 🛠️ Skills & Focus Areas
+* **Systems & Networks:** Windows, Linux, and computer networking fundamentals.
+* **Programming & Web:** C#, object-oriented programming basics, and front-end fundamentals.
+* **Core Strengths:** Fast learner, analytical problem-solving, clear written communication, and high adaptability to new systems.
+* **Availability:** Full-time remote work · Commercial schedule.
 
+---
 
-
-
-
-
- 
+### 📫 Contact & Links
+* **GitHub:** [@lucasrocha96](https://github.com/lucasrocha96)
